@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Berita | SD Tunas Cendekia</title>
+<meta name="description" content="Kegiatan, prestasi, agenda, dan pengumuman terbaru sekolah. Demo website buatan Web Services by REPLACE, data fiktif.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://replaceid.org/demo/sekolah/berita.html">
+<link rel="icon" type="image/png" href="../../logo.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Berita | SD Tunas Cendekia">
+<meta property="og:description" content="Kegiatan, prestasi, agenda, dan pengumuman terbaru sekolah.">
+<meta property="og:url" content="https://replaceid.org/demo/sekolah/berita.html">
+<meta property="og:image" content="https://replaceid.org/demo/sekolah/img/sk-robot.jpg">
+<meta name="theme-color" content="#1f2a5c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="ribbon" role="note">
+  <div class="wrap">
+    <p><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Ini contoh website buatan Web Services by REPLACE. Nama sekolah, orang, angka, jadwal, dan biaya di dalamnya fiktif.</p>
+    <a href="../../web-services/index.html">Buat website seperti ini <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="index.html" class="logo" aria-label="SD Tunas Cendekia, beranda">
+      <span class="mk"><i class="fa-solid fa-seedling" aria-hidden="true"></i></span>
+      <span><b>SD Tunas Cendekia</b><span>Sekolah dasar swasta</span></span>
+    </a>
+    <nav class="menu" aria-label="Navigasi utama">
+      <a href="profil.html">Profil</a>
+      <a href="akademik.html">Akademik</a>
+      <a href="pendaftaran.html">Pendaftaran</a>
+      <a href="berita.html" class="active" aria-current="page">Berita</a>
+      <a href="galeri.html">Galeri</a>
+      <a href="kontak.html">Kontak</a>
+      <a class="portal-link" href="portal.html"><i class="fa-solid fa-user" aria-hidden="true"></i> Portal</a>
+      <a class="btn btn-main" href="pendaftaran.html#daftar"><i class="fa-solid fa-pen-to-square" aria-hidden="true"></i> Daftar online</a>
+    </nav>
+    <button class="burger" id="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="mmenu"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+  </div>
+</header>
+
+<div class="mmenu" id="mmenu" aria-hidden="true">
+  <div class="mmenu-bg" data-close></div>
+  <div class="mmenu-panel" role="dialog" aria-modal="true" aria-label="Menu">
+    <button class="x" type="button" aria-label="Tutup menu" data-close><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    <a class="l" href="index.html">Beranda</a>
+    <a class="l" href="profil.html">Profil</a>
+    <a class="l" href="akademik.html">Akademik</a>
+    <a class="l" href="pendaftaran.html">Pendaftaran</a>
+    <a class="l active" href="berita.html">Berita</a>
+    <a class="l" href="galeri.html">Galeri</a>
+    <a class="l" href="kontak.html">Kontak</a>
+    <a class="l" href="portal.html">Portal orang tua</a>
+    <a class="btn btn-main" href="pendaftaran.html#daftar"><i class="fa-solid fa-pen-to-square" aria-hidden="true"></i> Daftar online</a>
+  </div>
+</div>
+
+<main>
+<section class="page-hero">
+  <div class="wrap">
+    <ol class="crumbs" aria-label="Lokasi halaman">
+      <li><a href="index.html">Beranda</a></li>
+      <li aria-hidden="true"><i class="fa-solid fa-chevron-right"></i></li>
+      <li aria-current="page">Berita</li>
+    </ol>
+    <span class="note-tag">Kabar sekolah</span>
+    <h1>Berita dan agenda sekolah</h1>
+    <p class="lede">Kegiatan, prestasi, dan pengumuman terbaru dari SD Tunas Cendekia.</p>
+  </div>
+  <i class="fa-solid fa-newspaper doodle" aria-hidden="true" style="color:var(--krayon)"></i>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="toolbar rv">
+      <div class="chips" role="group" aria-label="Kategori berita">
+        <button class="chip" type="button" data-cat="semua" aria-pressed="true">Semua</button>
+        <button class="chip" type="button" data-cat="pengumuman" aria-pressed="false">Pengumuman</button>
+        <button class="chip" type="button" data-cat="agenda" aria-pressed="false">Agenda</button>
+        <button class="chip" type="button" data-cat="prestasi" aria-pressed="false">Prestasi</button>
+        <button class="chip" type="button" data-cat="kegiatan" aria-pressed="false">Kegiatan</button>
+      </div>
+      <div class="search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><label for="newsSearch" class="sr-only">Cari berita</label><input id="newsSearch" type="search" placeholder="Cari berita"></div>
+    </div>
+    <div class="news-grid" id="newsList">
+      <article class="post rv " data-cat="prestasi">
+        <div class="thumb"><img src="img/sk-robot.jpg" alt="Robot edukasi beroda" loading="lazy" style="object-fit:contain;background:#fff;padding:10px"></div>
+        <div class="date"><span class="cal"><small>DES</small><b>12</b></span><span class="type">Prestasi</span></div>
+        <h3>Tim robotik juara 2 lomba tingkat kota</h3>
+        <p>Robot penyortir sampah buatan murid kelas 5 mendapat penghargaan dewan juri.</p>
+        <a class="more" href="berita-robotik.html">Baca selengkapnya <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </article>
+      <article class="post rv d1" data-cat="agenda">
+        <div class="thumb"><img src="img/sk-lab.jpg" alt="Mikroskop di laboratorium" loading="lazy"></div>
+        <div class="date"><span class="cal"><small>JAN</small><b>23</b></span><span class="type">Agenda</span></div>
+        <h3>Open house dan uji coba kelas sains</h3>
+        <p>Calon orang tua bisa melihat langsung kegiatan belajar dan berkeliling sekolah.</p>
+        <a class="more" href="#" data-demo="Di demo ini, contoh halaman isi berita tersedia untuk berita Tim robotik.">Baca selengkapnya <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </article>
+      <article class="post rv d2" data-cat="kegiatan">
+        <div class="thumb"><img src="img/sk-quran.jpg" alt="Mushaf Al-Qur'an terbuka" loading="lazy"></div>
+        <div class="date"><span class="cal"><small>NOV</small><b>28</b></span><span class="type">Kegiatan</span></div>
+        <h3>Wisuda tahfidz angkatan ke-12</h3>
+        <p>Empat puluh murid menyelesaikan target hafalan tahun ini bersama keluarga.</p>
+        <a class="more" href="#" data-demo="Di demo ini, contoh halaman isi berita tersedia untuk berita Tim robotik.">Baca selengkapnya <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </article>
+      <article class="post rv " data-cat="pengumuman">
+        <div class="thumb"><img src="img/sk-kelas.jpg" alt="Ruang kelas" loading="lazy"></div>
+        <div class="date"><span class="cal"><small>JAN</small><b>05</b></span><span class="type">Pengumuman</span></div>
+        <h3>Pendaftaran murid baru 2027/2028 dibuka</h3>
+        <p>Gelombang 1 berlangsung sampai 28 Februari. Semua berkas diunggah online.</p>
+        <a class="more" href="#" data-demo="Di demo ini, contoh halaman isi berita tersedia untuk berita Tim robotik.">Baca selengkapnya <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </article>
+      <article class="post rv d1" data-cat="prestasi">
+        <div class="thumb"><img src="img/sk-seni.jpg" alt="Peralatan menggambar" loading="lazy"></div>
+        <div class="date"><span class="cal"><small>NOV</small><b>02</b></span><span class="type">Prestasi</span></div>
+        <h3>Juara 1 lomba poster hemat energi</h3>
+        <p>Karya murid kelas 4 terpilih dari 63 peserta tingkat kecamatan.</p>
+        <a class="more" href="#" data-demo="Di demo ini, contoh halaman isi berita tersedia untuk berita Tim robotik.">Baca selengkapnya <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </article>
+      <article class="post rv d2" data-cat="kegiatan">
+        <div class="thumb"><img src="img/sk-menulis.jpg" alt="Tangan menulis di kertas" loading="lazy"></div>
+        <div class="date"><span class="cal"><small>OKT</small><b>20</b></span><span class="type">Kegiatan</span></div>
+        <h3>Pekan bercerita: 120 murid tampil di depan kelas</h3>
+        <p>Setiap murid membawakan cerita karangannya sendiri selama tiga menit.</p>
+        <a class="more" href="#" data-demo="Di demo ini, contoh halaman isi berita tersedia untuk berita Tim robotik.">Baca selengkapnya <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </article>
+      <article class="post rv " data-cat="pengumuman">
+        <div class="thumb"><img src="img/sk-perpustakaan.jpg" alt="Rak buku perpustakaan" loading="lazy"></div>
+        <div class="date"><span class="cal"><small>OKT</small><b>14</b></span><span class="type">Pengumuman</span></div>
+        <h3>Perpustakaan kini buka sampai pukul 16.00</h3>
+        <p>Murid dan orang tua bisa meminjam buku setelah jam pelajaran selesai.</p>
+        <a class="more" href="#" data-demo="Di demo ini, contoh halaman isi berita tersedia untuk berita Tim robotik.">Baca selengkapnya <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </article>
+      <article class="post rv d1" data-cat="agenda">
+        <div class="thumb"><img src="img/sk-lab.jpg" alt="Mikroskop" loading="lazy"></div>
+        <div class="date"><span class="cal"><small>DES</small><b>08</b></span><span class="type">Agenda</span></div>
+        <h3>Pameran sains semester ganjil</h3>
+        <p>Tiga puluh proyek sains murid dipamerkan di aula, terbuka untuk umum.</p>
+        <a class="more" href="#" data-demo="Di demo ini, contoh halaman isi berita tersedia untuk berita Tim robotik.">Baca selengkapnya <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </article>
+      <article class="post rv d2" data-cat="pengumuman">
+        <div class="thumb"><img src="img/sk-menulis.jpg" alt="Tangan menulis" loading="lazy"></div>
+        <div class="date"><span class="cal"><small>NOV</small><b>25</b></span><span class="type">Pengumuman</span></div>
+        <h3>Jadwal penilaian akhir semester ganjil</h3>
+        <p>Penilaian berlangsung 1 sampai 6 Desember. Rapor dibagikan 19 Desember.</p>
+        <a class="more" href="#" data-demo="Di demo ini, contoh halaman isi berita tersedia untuk berita Tim robotik.">Baca selengkapnya <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </article>
+    </div>
+    <div class="empty" id="newsEmpty"><i class="fa-regular fa-folder-open" aria-hidden="true"></i>Belum ada berita yang cocok. Coba kata kunci lain.</div>
+    <nav class="pager" aria-label="Halaman berita"><button type="button" aria-current="page">1</button><button type="button">2</button><button type="button">3</button></nav>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a href="index.html" class="logo"><span class="mk"><i class="fa-solid fa-seedling" aria-hidden="true"></i></span><span><b>SD Tunas Cendekia</b><span>Sekolah dasar swasta</span></span></a>
+        <p>Sekolah fiktif untuk keperluan demo. Semua nama, angka, dan jadwal hanya contoh.</p>
+      </div>
+      <div>
+        <h4>Jelajahi</h4>
+        <ul>
+          <li><a href="profil.html">Profil sekolah</a></li>
+          <li><a href="akademik.html">Akademik</a></li>
+          <li><a href="pendaftaran.html">Pendaftaran</a></li>
+          <li><a href="berita.html">Berita</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+          <li><a href="portal.html">Portal orang tua</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Mau website seperti ini?</h4>
+        <ul>
+          <li><a href="../../web-services/index.html">Lihat paket Web Services</a></li>
+          <li><a href="https://wa.me/6282227305366?text=Halo%20Web%20Services%2C%20saya%20lihat%20demo%20website%20sekolah%20dan%20mau%20tanya." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Chat Web Services</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="made">
+      <span>Demo website sekolah</span>
+      <span>Dibuat oleh <a href="../../web-services/index.html">Web Services by REPLACE</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="wa-float" type="button" aria-label="Chat WhatsApp sekolah" data-demo="Di website asli, tombol ini membuka WhatsApp admin sekolah."><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></button>
+<div class="toast" id="toast" role="status" aria-live="polite"><i class="fa-solid fa-circle-info" aria-hidden="true"></i><span id="toastText"></span></div>
+<script src="assets/app.js"></script>
+</body>
+</html>
