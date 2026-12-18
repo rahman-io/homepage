@@ -6,8 +6,8 @@
 <title>Web Services: Website yang Mendatangkan Chat, Pesanan, dan Pendaftaran | REPLACE</title>
 <link rel="icon" type="image/png" href="../logo.png">
 <link rel="apple-touch-icon" href="../logo.png">
-<meta name="description" content="Web Services by REPLACE membuat website yang mengubah pengunjung menjadi chat WhatsApp, pesanan, dan pendaftaran. Untuk UMKM, sekolah, klinik, dan instansi di seluruh Indonesia. Bayar DP 50%, kode 100% milik Anda.">
-<meta name="keywords" content="jasa pembuatan website, landing page, company profile, toko online, website sekolah, website UMKM, aplikasi web, otomasi admin, REPLACE, Web Services, Indonesia">
+<meta name="description" content="Web Services by REPLACE membuat website, aplikasi mobile, chatbot AI, dan otomasi yang mengubah pengunjung menjadi chat WhatsApp, pesanan, dan pendaftaran. Pekerjaan kecil juga diterima. Untuk UMKM, sekolah, klinik, dan instansi di seluruh Indonesia. Bayar DP 50%, kode 100% milik Anda.">
+<meta name="keywords" content="jasa pembuatan website, landing page, company profile, toko online, website sekolah, website UMKM, aplikasi web, aplikasi mobile, chatbot AI, integrasi AI, otomasi n8n, perbaikan WordPress, Shopify, otomasi admin, REPLACE, Web Services, Indonesia">
 <meta name="author" content="A. Rahman">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://replaceid.org/web-services/">
@@ -32,12 +32,19 @@
   "email": "replace.institute.official@gmail.com",
   "telephone": "+6282227305366",
   "areaServed": "ID",
-  "description": "Pembuatan website, toko online, aplikasi web, dan otomasi admin untuk UMKM, sekolah, klinik, dan instansi di Indonesia.",
+  "description": "Pembuatan website, toko online, aplikasi web dan mobile, chatbot AI, integrasi AI, otomasi, serta perbaikan website dan aplikasi untuk UMKM, sekolah, klinik, dan instansi di Indonesia.",
   "parentOrganization": { "@type": "Organization", "name": "REPLACE Institute", "url": "https://replaceid.org/" },
   "makesOffer": [
     { "@type": "Offer", "name": "Starter: Landing Page", "price": "1499000", "priceCurrency": "IDR" },
     { "@type": "Offer", "name": "Growth: Company Profile", "price": "3489000", "priceCurrency": "IDR" },
-    { "@type": "Offer", "name": "Pro: UMKM, Toko Online & Instansi", "price": "4998000", "priceCurrency": "IDR" }
+    { "@type": "Offer", "name": "Pro: UMKM, Toko Online & Instansi", "price": "4998000", "priceCurrency": "IDR" },
+    { "@type": "Offer", "name": "Chatbot AI", "price": "1250000", "priceCurrency": "IDR" },
+    { "@type": "Offer", "name": "Integrasi AI", "price": "1500000", "priceCurrency": "IDR" },
+    { "@type": "Offer", "name": "Otomasi alur kerja", "price": "500000", "priceCurrency": "IDR" },
+    { "@type": "Offer", "name": "Aplikasi mobile (MVP)", "price": "7500000", "priceCurrency": "IDR" },
+    { "@type": "Offer", "name": "Audit aplikasi buatan AI", "price": "500000", "priceCurrency": "IDR" },
+    { "@type": "Offer", "name": "Perbaikan WordPress", "price": "200000", "priceCurrency": "IDR" },
+    { "@type": "Offer", "name": "Setup toko Shopify", "price": "1500000", "priceCurrency": "IDR" }
   ]
 }
 </script>
@@ -219,6 +226,49 @@
   @media(max-width:640px){.bento{grid-template-columns:1fr}.tile.wide{grid-column:auto}.tile{min-height:0;padding:26px}}
 
 
+  /* Lebih dari website: aplikasi, AI, perbaikan */
+  .more{position:relative;background:var(--night);color:#fff;overflow:hidden}
+  .more::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(620px 460px at 100% 0%,rgba(109,77,255,.42),transparent 70%),radial-gradient(420px 360px at 0% 100%,rgba(255,106,44,.16),transparent 70%)}
+  .more .wrap{position:relative}
+  .more h2{color:#fff;max-width:22ch}
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+  .filters button{font:700 14px/1 var(--font);color:#e7e2ff;background:rgba(201,190,255,.1);border:1px solid transparent;padding:11px 16px;border-radius:100px;cursor:pointer;transition:background .15s,color .15s}
+  .filters button:hover{background:rgba(201,190,255,.18)}
+  .filters button[aria-pressed="true"]{background:#fff;color:var(--ink)}
+  .svc-list{list-style:none;border-top:1px solid var(--night-line)}
+  .svc{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.5fr) minmax(0,.75fr);gap:34px;padding:30px 0;border-bottom:1px solid var(--night-line);align-items:start}
+  .svc[hidden]{display:none}
+  .svc-name{display:flex;gap:16px;align-items:flex-start}
+  .svc-name .ic{flex:none;width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:19px;color:#fff}
+  .svc-name small{display:block;font-size:13.5px;font-weight:700;color:var(--lilac);margin-bottom:6px}
+  .svc-name h3{font-size:21px;letter-spacing:-.02em;line-height:1.2}
+  .svc-desc p{color:#d9d2ff;font-size:15.5px}
+  .svc-desc p a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+  .svc-desc .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .svc-desc .tags span{font-size:13px;font-weight:600;color:#efeaff;background:rgba(201,190,255,.12);padding:6px 12px;border-radius:100px}
+  .svc-price{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+  .svc-price .from{font-size:13.5px;color:var(--lilac)}
+  .svc-price b{font-size:23px;font-weight:800;letter-spacing:-.02em}
+  .svc-price .svc-note{font-size:13px;color:#b9b0e6;line-height:1.45}
+  .svc-price a{margin-top:12px;display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14.5px;color:#fff;padding:10px 16px;border-radius:100px;box-shadow:inset 0 0 0 1.5px rgba(201,190,255,.4);transition:box-shadow .15s,background .15s}
+  .svc-price a:hover{background:rgba(201,190,255,.12);box-shadow:inset 0 0 0 1.5px #fff}
+  .svc-price a i{color:var(--wa);font-size:17px}
+  @media(max-width:960px){.svc{grid-template-columns:1fr 1fr;gap:18px 30px}.svc-name{grid-column:1/-1}}
+  @media(max-width:600px){.svc{grid-template-columns:1fr;padding:26px 0}.svc-price{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 8px}.svc-price .svc-note{flex-basis:100%}.svc-price a{margin-top:6px}}
+  .small-jobs{margin-top:64px;background:#fff;color:var(--ink);border-radius:var(--r-xl);padding:44px;display:grid;grid-template-columns:.85fr 1.3fr;gap:46px;align-items:start}
+  .small-jobs h3{font-size:clamp(24px,2.6vw,30px);letter-spacing:-.025em}
+  .small-jobs > div > p{margin-top:12px;color:var(--muted)}
+  .small-jobs .btn{margin-top:24px}
+  .small-jobs .fine{margin-top:16px;font-size:13.5px;color:var(--muted)}
+  .price-list{list-style:none;border-top:1px solid var(--line)}
+  .price-list li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:15px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+  .price-list li span{display:flex;gap:12px;align-items:baseline}
+  .price-list li span i{color:var(--violet);width:18px;text-align:center;flex:none}
+  .price-list li b{white-space:nowrap;font-weight:800}
+  .price-list li b small{font-weight:600;color:var(--muted);font-size:13px;margin-right:4px}
+  @media(max-width:900px){.small-jobs{grid-template-columns:1fr;gap:28px;padding:34px 26px}}
+  @media(max-width:480px){.price-list li{flex-direction:column;gap:4px}.price-list li b{padding-left:30px}}
+
   /* Showcase (demos) */
   .showcase{background:var(--paper)}
   .demos{display:grid;grid-template-columns:1fr 1fr;gap:26px}
@@ -392,6 +442,7 @@
     <nav class="nav-links" aria-label="Navigasi utama">
       <a href="#masalah">Masalah</a>
       <a href="#layanan">Layanan</a>
+      <a href="#aplikasi">Aplikasi &amp; AI</a>
       <a href="#contoh">Contoh</a>
       <a href="#paket">Harga</a>
       <a href="#proses">Cara kerja</a>
@@ -410,7 +461,8 @@
       <button class="mmenu-close" type="button" aria-label="Tutup menu" data-close><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
     </div>
     <a class="link" href="#masalah" data-close>Masalah</a>
-    <a class="link" href="#layanan" data-close>Layanan</a>
+    <a class="link" href="#layanan" data-close>Layanan website</a>
+    <a class="link" href="#aplikasi" data-close>Aplikasi, AI &amp; perbaikan</a>
     <a class="link" href="#contoh" data-close>Contoh website</a>
     <a class="link" href="#paket" data-close>Harga</a>
     <a class="link" href="#proses" data-close>Cara kerja</a>
@@ -580,6 +632,79 @@
         <h3>Perawatan &amp; keamanan</h3>
         <p>Backup, pembaruan, dan pemantauan rutin agar website tetap cepat dan aman dari peretasan.</p>
       </article>
+    </div>
+  </div>
+</section>
+
+<!-- LEBIH DARI WEBSITE -->
+<section class="sec more on-dark" id="aplikasi" aria-labelledby="more-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="more-title">Bukan cuma website. Aplikasi, AI, dan perbaikan juga kami kerjakan.</h2>
+      <p class="lede">Pilih dari masalah yang sedang Anda hadapi. Harga di bawah adalah titik awal. Harga pasti kami sampaikan setelah melihat kebutuhannya, sebelum pekerjaan dimulai.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Saring jasa">
+      <button type="button" data-f="all" aria-pressed="true">Semua</button>
+      <button type="button" data-f="ai" aria-pressed="false">AI dan otomasi</button>
+      <button type="button" data-f="app" aria-pressed="false">Aplikasi</button>
+      <button type="button" data-f="web" aria-pressed="false">Website dan toko</button>
+      <button type="button" data-f="fix" aria-pressed="false">Perbaikan</button>
+    </div>
+    <ul class="svc-list" id="svcList">
+      <li class="svc" data-cat="ai">
+        <div class="svc-name"><span class="ic c-pink"><i class="fa-solid fa-comments" aria-hidden="true"></i></span><div><small>Chatbot AI</small><h3>Pelanggan tetap dijawab, bahkan jam 2 pagi</h3></div></div>
+        <div class="svc-desc"><p>Chatbot yang menjawab dari data usaha Anda sendiri: harga, jadwal, stok, sampai cara mendaftar. Pertanyaan yang tidak bisa dijawab langsung diteruskan ke admin.</p><div class="tags"><span>WhatsApp</span><span>Website</span><span>Diteruskan ke admin</span></div></div>
+        <div class="svc-price"><span class="from">mulai</span><b>Rp1.250.000</b><span class="svc-note">Belum termasuk biaya pemakaian AI bulanan, yang kami jelaskan di awal.</span><a href="https://wa.me/6282227305366?text=Halo%20Web%20Services%2C%20saya%20mau%20tanya%20soal%20chatbot%20AI%20untuk%20usaha%20saya." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Tanyakan</a></div>
+      </li>
+      <li class="svc" data-cat="ai">
+        <div class="svc-name"><span class="ic c-violet"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span><div><small>Integrasi AI</small><h3>Pasang AI di sistem yang sudah Anda pakai</h3></div></div>
+        <div class="svc-desc"><p>Tanpa ganti sistem. Kami sambungkan AI ke website, aplikasi, atau spreadsheet Anda untuk meringkas laporan, membaca dokumen, membuat draf balasan, atau memilah data yang masuk.</p><div class="tags"><span>Ringkas laporan</span><span>Baca PDF dan dokumen</span><span>Pilah data masuk</span></div></div>
+        <div class="svc-price"><span class="from">mulai</span><b>Rp1.500.000</b><span class="svc-note">Harga akhir mengikuti sistem yang disambungkan.</span><a href="https://wa.me/6282227305366?text=Halo%20Web%20Services%2C%20saya%20mau%20tanya%20soal%20integrasi%20AI%20ke%20sistem%20kami." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Tanyakan</a></div>
+      </li>
+      <li class="svc" data-cat="ai">
+        <div class="svc-name"><span class="ic c-blue"><i class="fa-solid fa-gears" aria-hidden="true"></i></span><div><small>Otomasi alur kerja</small><h3>Pekerjaan admin yang berulang, jalan sendiri</h3></div></div>
+        <div class="svc-desc"><p>Formulir masuk langsung tercatat di Google Sheets, pesanan baru mengirim notifikasi ke WhatsApp, laporan mingguan terkirim otomatis. Kami rangkai dengan n8n, Make, atau Google Apps Script.</p><div class="tags"><span>Google Sheets</span><span>Notifikasi WhatsApp</span><span>Laporan otomatis</span></div></div>
+        <div class="svc-price"><span class="from">mulai</span><b>Rp500.000</b><span class="svc-note">Untuk satu alur kerja sederhana.</span><a href="https://wa.me/6282227305366?text=Halo%20Web%20Services%2C%20saya%20mau%20tanya%20soal%20otomasi%20pekerjaan%20admin." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Tanyakan</a></div>
+      </li>
+      <li class="svc" data-cat="app">
+        <div class="svc-name"><span class="ic c-teal"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i></span><div><small>Aplikasi mobile</small><h3>Aplikasi Android dan iOS untuk usaha Anda</h3></div></div>
+        <div class="svc-desc"><p>Mulai dari versi pertama (MVP) untuk diuji ke pengguna sungguhan, sampai aplikasi yang siap terbit di Google Play dan App Store.</p><div class="tags"><span>Android</span><span>iOS</span><span>Flutter atau React Native</span></div></div>
+        <div class="svc-price"><span class="from">mulai</span><b>Rp7.500.000</b><span class="svc-note">Untuk MVP dengan fitur inti.</span><a href="https://wa.me/6282227305366?text=Halo%20Web%20Services%2C%20saya%20mau%20tanya%20soal%20pembuatan%20aplikasi%20mobile." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Tanyakan</a></div>
+      </li>
+      <li class="svc" data-cat="app fix">
+        <div class="svc-name"><span class="ic c-orange"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></span><div><small>Merapikan aplikasi buatan AI</small><h3>Aplikasi buatan AI Anda, kami siapkan sampai rilis</h3></div></div>
+        <div class="svc-desc"><p>Sudah membuat aplikasi dengan Lovable, Bolt, Cursor, atau v0 tapi belum berani dirilis? Kami periksa keamanan, data, dan errornya, lalu kami perbaiki dan terbitkan.</p><div class="tags"><span>Audit siap rilis</span><span>Supabase dan database</span><span>Terbit ke Play Store</span></div></div>
+        <div class="svc-price"><span class="from">mulai</span><b>Rp500.000</b><span class="svc-note">Untuk audit beserta daftar perbaikan yang wajib dan yang bisa menyusul.</span><a href="https://wa.me/6282227305366?text=Halo%20Web%20Services%2C%20saya%20punya%20aplikasi%20buatan%20AI%20yang%20mau%20dirapikan%20sebelum%20rilis." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Tanyakan</a></div>
+      </li>
+      <li class="svc" data-cat="web fix">
+        <div class="svc-name"><span class="ic c-blue"><i class="fa-brands fa-wordpress" aria-hidden="true"></i></span><div><small>WordPress</small><h3>Website WordPress yang rusak, lambat, atau ketinggalan zaman</h3></div></div>
+        <div class="svc-desc"><p>Perbaikan error, update tema dan plugin dengan backup lebih dulu, mempercepat loading, sampai redesign total dengan Elementor atau tema custom.</p><div class="tags"><span>Perbaikan error</span><span>Update aman</span><span>Redesign</span></div></div>
+        <div class="svc-price"><span class="from">mulai</span><b>Rp200.000</b><span class="svc-note">Untuk perbaikan. Redesign mengikuti paket website di bawah.</span><a href="https://wa.me/6282227305366?text=Halo%20Web%20Services%2C%20saya%20mau%20tanya%20soal%20website%20WordPress%20saya." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Tanyakan</a></div>
+      </li>
+      <li class="svc" data-cat="web">
+        <div class="svc-name"><span class="ic c-green"><i class="fa-solid fa-store" aria-hidden="true"></i></span><div><small>Toko online dan Shopify</small><h3>Toko online yang siap menerima pesanan</h3></div></div>
+        <div class="svc-desc"><p>Toko custom seperti <a href="../demo/toko/index.html">demo Toko Rimbun</a>, atau toko Shopify dan WooCommerce lengkap dengan tema, produk, ongkir, dan pembayaran. Toko yang sudah berjalan juga bisa kami rapikan.</p><div class="tags"><span>Shopify</span><span>WooCommerce</span><span>Toko custom</span></div></div>
+        <div class="svc-price"><span class="from">mulai</span><b>Rp1.500.000</b><span class="svc-note">Untuk setup toko Shopify. Toko custom mengikuti paket Pro.</span><a href="https://wa.me/6282227305366?text=Halo%20Web%20Services%2C%20saya%20mau%20tanya%20soal%20toko%20online%20atau%20Shopify." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Tanyakan</a></div>
+      </li>
+    </ul>
+    <p class="sr-only" id="svcCount" aria-live="polite"></p>
+
+    <div class="small-jobs" id="kecil">
+      <div>
+        <h3>Pekerjaan kecil juga kami terima</h3>
+        <p>Cukup satu error yang mengganggu, atau satu formulir yang ingin langsung tercatat? Kirim tangkapan layar masalahnya. Kami cek gratis, lalu sampaikan harga pastinya sebelum mulai.</p>
+        <a class="btn btn-primary" href="https://wa.me/6282227305366?text=Halo%20Web%20Services%2C%20saya%20punya%20pekerjaan%20kecil.%20Ini%20masalahnya%3A" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Kirim masalahnya</a>
+        <p class="fine">Biaya akun developer Google Play dan Apple dibayar langsung oleh Anda ke Google dan Apple.</p>
+      </div>
+      <ul class="price-list">
+          <li><span><i class="fa-solid fa-bug" aria-hidden="true"></i>Perbaiki satu error atau tampilan yang rusak</span><b><small>mulai</small>Rp150.000</b></li>
+          <li><span><i class="fa-solid fa-rotate" aria-hidden="true"></i>Update WordPress dan plugin, dengan backup</span><b><small>mulai</small>Rp200.000</b></li>
+          <li><span><i class="fa-solid fa-gauge-high" aria-hidden="true"></i>Percepat loading website</span><b><small>mulai</small>Rp350.000</b></li>
+          <li><span><i class="fa-solid fa-table" aria-hidden="true"></i>Sambungkan formulir ke Google Sheets dan WhatsApp</span><b><small>mulai</small>Rp300.000</b></li>
+          <li><span><i class="fa-solid fa-server" aria-hidden="true"></i>Pindah hosting, domain, atau perbaikan DNS</span><b><small>mulai</small>Rp300.000</b></li>
+          <li><span><i class="fa-brands fa-google-play" aria-hidden="true"></i>Terbitkan aplikasi ke Google Play</span><b><small>mulai</small>Rp400.000</b></li>
+          <li><span><i class="fa-brands fa-app-store-ios" aria-hidden="true"></i>Terbitkan aplikasi ke App Store</span><b><small>mulai</small>Rp600.000</b></li>
+      </ul>
     </div>
   </div>
 </section>
@@ -843,6 +968,14 @@
         <p>Bisa, misalnya asisten chat yang menjawab dari data usaha Anda. Fitur AI memiliki biaya pemakaian bulanan, dan kami jelaskan besarnya sebelum Anda memutuskan.</p>
       </details>
       <details>
+        <summary>Apakah pekerjaan kecil juga diterima? <i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
+        <p>Ya. Memperbaiki satu error, update plugin, atau menyambungkan formulir ke Google Sheets tetap kami kerjakan. Kirim masalahnya lewat WhatsApp, kami cek gratis dan sampaikan harga pasti sebelum mulai.</p>
+      </details>
+      <details>
+        <summary>Aplikasi saya dibuat pakai AI. Bisa dibantu? <i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
+        <p>Bisa. Banyak aplikasi buatan Lovable, Bolt, atau Cursor berjalan saat dicoba sendiri, tetapi belum aman dipakai banyak orang. Kami mulai dengan audit: daftar yang wajib diperbaiki sebelum rilis, dan yang bisa menyusul.</p>
+      </details>
+      <details>
         <summary>Usaha saya di luar kota, apakah bisa? <i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
         <p>Bisa. Seluruh proses kami kerjakan jarak jauh untuk klien di seluruh Indonesia.</p>
       </details>
@@ -874,12 +1007,14 @@
     <div class="foot">
       <div>
         <a href="../index.html" class="brand"><img src="../logo.png" alt="" width="36" height="36"><span class="brand-name"><b>REPLACE</b><span>Web Services</span></span></a>
-        <p>Studio desain dan pengembangan website milik REPLACE. Dikerjakan jarak jauh untuk klien di seluruh Indonesia.</p>
+        <p>Studio website, aplikasi, dan otomasi AI milik REPLACE. Dikerjakan jarak jauh untuk klien di seluruh Indonesia.</p>
       </div>
       <div>
         <h4>Web Services</h4>
         <ul>
-          <li><a href="#layanan">Layanan</a></li>
+          <li><a href="#layanan">Layanan website</a></li>
+          <li><a href="#aplikasi">Aplikasi, AI &amp; perbaikan</a></li>
+          <li><a href="#kecil">Pekerjaan kecil</a></li>
           <li><a href="#contoh">Contoh website</a></li>
           <li><a href="#paket">Harga</a></li>
           <li><a href="#proses">Cara kerja</a></li>
@@ -935,6 +1070,14 @@
   burger.addEventListener("click",function(){setMenu(true);});
   menu.querySelectorAll("[data-close]").forEach(function(el){el.addEventListener("click",function(){setMenu(false);});});
   document.addEventListener("keydown",function(e){if(e.key==="Escape"&&menu.classList.contains("open"))setMenu(false);});
+
+  var fl=document.querySelectorAll(".filters button"), rows=document.querySelectorAll("#svcList .svc"), cnt=document.getElementById("svcCount");
+  fl.forEach(function(b){b.addEventListener("click",function(){
+    var f=b.getAttribute("data-f"), n=0;
+    fl.forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false");});
+    rows.forEach(function(r){var on=f==="all"||(" "+r.getAttribute("data-cat")+" ").indexOf(" "+f+" ")>-1;r.hidden=!on;if(on)n++;});
+    cnt.textContent=n+" jasa ditampilkan";
+  });});
 })();
 </script>
 </body>
