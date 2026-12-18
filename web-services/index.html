@@ -219,27 +219,28 @@
   @media(max-width:640px){.bento{grid-template-columns:1fr}.tile.wide{grid-column:auto}.tile{min-height:0;padding:26px}}
 
 
-  /* Showcase (demo) */
+  /* Showcase (demos) */
   .showcase{background:var(--paper)}
-  .show-in{display:grid;grid-template-columns:.95fr 1.05fr;gap:60px;align-items:center}
-  .show-list{list-style:none;margin-top:26px;display:flex;flex-direction:column;gap:14px}
-  .show-list li{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start;color:var(--ink-2)}
-  .show-list li b{display:block;color:var(--ink)}
-  .show-list .ic{width:40px;height:40px;border-radius:12px;background:var(--violet-wash);color:var(--violet);display:flex;align-items:center;justify-content:center;font-size:16px}
-  .show-actions{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
-  .show-actions .btn-outline{background:transparent}
-  .shots{position:relative;padding-bottom:70px}
-  .shot{display:block;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 34px 70px -34px rgba(40,25,110,.55),0 0 0 1px rgba(40,25,110,.08);transition:transform .3s ease}
-  .shot .b-bar{display:flex;align-items:center;gap:10px;padding:9px 12px;background:#f1eef9;border-bottom:1px solid var(--line)}
+  .demos{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .demo{background:#fff;border:1px solid var(--line);border-radius:26px;padding:22px 22px 26px;display:flex;flex-direction:column}
+  .shots{position:relative;padding-bottom:54px;margin-bottom:6px}
+  .shot{display:block;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 26px 50px -30px rgba(40,25,110,.55),0 0 0 1px rgba(40,25,110,.08);transition:transform .3s ease}
+  .shot .b-bar{display:flex;align-items:center;gap:10px;padding:8px 11px;background:#f1eef9;border-bottom:1px solid var(--line)}
+  .shot .b-url{font-size:11.5px;padding:5px 10px}
   .shot img{width:100%;height:auto}
-  .shot.main{transform:rotate(-1.2deg)}
-  .shot.main:hover{transform:rotate(0) translateY(-4px)}
-  .shot.sub{position:absolute;right:-14px;bottom:0;width:58%;transform:rotate(2.5deg)}
+  .shot.main:hover,.shot.sub:hover{transform:translateY(-4px)}
+  .shot.sub{position:absolute;right:-8px;bottom:0;width:52%;transform:rotate(2deg)}
   .shot.sub:hover{transform:rotate(0) translateY(-4px)}
-  .shot-tag{position:absolute;left:14px;bottom:24px;display:inline-flex;align-items:center;gap:8px;background:var(--night);color:#fff;font-size:13px;font-weight:700;padding:8px 13px;border-radius:100px;box-shadow:0 12px 24px -12px rgba(10,6,40,.7)}
-  .shot-tag i{color:var(--wa)}
-  @media(max-width:960px){.show-in{grid-template-columns:1fr;gap:44px}.shots{max-width:620px}}
-  @media(max-width:560px){.shot.sub{right:-4px;width:64%}.shots{padding-bottom:56px}}
+  .demo-kind{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:var(--violet);margin-top:18px}
+  .demo h3{font-size:24px;letter-spacing:-.02em;margin-top:6px}
+  .demo p.d{color:var(--muted);margin-top:8px}
+  .feat-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .feat-chips span{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;color:var(--ink-2);background:var(--paper);border-radius:100px;padding:6px 12px}
+  .feat-chips i{color:var(--violet);font-size:12px}
+  .demo-actions{margin-top:auto;padding-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+  .demo-actions .btn{padding:13px 20px;font-size:15px}
+  @media(max-width:960px){.demos{grid-template-columns:1fr}}
+  @media(max-width:560px){.demo{padding:16px 16px 22px}.shots{padding-bottom:40px}.shot.sub{right:-4px;width:58%}}
 
   /* Proof band */
   .proof{background:var(--night);color:#fff;position:relative;overflow:hidden}
@@ -585,29 +586,50 @@
 
 <!-- SHOWCASE -->
 <section class="sec showcase" id="contoh">
-  <div class="wrap show-in">
-    <div>
+  <div class="wrap">
+    <div class="sec-head">
       <h2>Lihat dulu hasilnya, baru putuskan</h2>
-      <p class="lede">Contoh website sekolah lengkap buatan kami. Semua halamannya bisa diklik dan dicoba, dari formulir pendaftaran sampai portal orang tua.</p>
-      <ul class="show-list">
-        <li><span class="ic"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span><div><b>9 halaman yang saling terhubung</b>Profil, akademik, berita, galeri, kontak, dan lainnya.</div></li>
-        <li><span class="ic"><i class="fa-solid fa-pen-to-square" aria-hidden="true"></i></span><div><b>Pendaftaran murid baru online</b>Formulir bertahap, unggah berkas, simulasi biaya, dan cek status.</div></li>
-        <li><span class="ic"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i></span><div><b>Portal orang tua</b>Tagihan SPP, progres hafalan, kehadiran, dan pengumuman dalam satu dasbor.</div></li>
-      </ul>
-      <div class="show-actions">
-        <a class="btn btn-primary" href="../demo/sekolah/index.html"><i class="fa-solid fa-display" aria-hidden="true"></i> Buka demo website sekolah</a>
-        <a class="btn btn-outline" href="../demo/sekolah/portal.html"><i class="fa-solid fa-user" aria-hidden="true"></i> Coba portal orang tua</a>
-      </div>
+      <p class="lede">Dua contoh website lengkap buatan kami. Semua halamannya bisa diklik dan dicoba, seperti website sungguhan.</p>
     </div>
-    <div class="shots">
-      <a class="shot main" href="../demo/sekolah/index.html" aria-label="Buka demo website sekolah">
-        <div class="b-bar"><div class="b-dots"><span></span><span></span><span></span></div><div class="b-url"><i class="fa-solid fa-lock" aria-hidden="true"></i> Demo website sekolah</div></div>
-        <img src="img/demo-sekolah.jpg" alt="Tampilan beranda demo website SD Tunas Cendekia" width="1200" height="750" loading="lazy">
-      </a>
-      <a class="shot sub" href="../demo/sekolah/portal.html" aria-label="Buka demo portal orang tua">
-        <img src="img/demo-sekolah-portal.jpg" alt="Tampilan dasbor portal orang tua di demo website sekolah" width="1200" height="750" loading="lazy">
-      </a>
-      <span class="shot-tag"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Bisa dicoba langsung</span>
+    <div class="demos">
+      <article class="demo">
+        <div class="shots">
+          <a class="shot main" href="../demo/sekolah/index.html" aria-label="Buka demo website sekolah">
+            <div class="b-bar"><div class="b-dots"><span></span><span></span><span></span></div><div class="b-url"><i class="fa-solid fa-lock" aria-hidden="true"></i> Demo website sekolah</div></div>
+            <img src="img/demo-sekolah.jpg" alt="Tampilan beranda demo website SD Tunas Cendekia" width="1200" height="750" loading="lazy">
+          </a>
+          <a class="shot sub" href="../demo/sekolah/portal.html" aria-label="Buka demo portal orang tua">
+            <img src="img/demo-sekolah-portal.jpg" alt="Tampilan dasbor portal orang tua" width="1200" height="750" loading="lazy">
+          </a>
+        </div>
+        <span class="demo-kind"><i class="fa-solid fa-school" aria-hidden="true"></i> Pendidikan</span>
+        <h3>Website sekolah</h3>
+        <p class="d">9 halaman untuk sekolah swasta, lengkap dengan pendaftaran murid baru online dan portal orang tua.</p>
+        <div class="feat-chips"><span><i class="fa-solid fa-pen-to-square" aria-hidden="true"></i> Pendaftaran online</span><span><i class="fa-solid fa-calculator" aria-hidden="true"></i> Simulasi biaya</span><span><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> Portal orang tua</span><span><i class="fa-solid fa-newspaper" aria-hidden="true"></i> Berita &amp; galeri</span></div>
+        <div class="demo-actions">
+          <a class="btn btn-primary" href="../demo/sekolah/index.html"><i class="fa-solid fa-display" aria-hidden="true"></i> Buka demo sekolah</a>
+          <a class="btn btn-outline" href="../demo/sekolah/portal.html">Coba portal orang tua</a>
+        </div>
+      </article>
+      <article class="demo">
+        <div class="shots">
+          <a class="shot main" href="../demo/toko/index.html" aria-label="Buka demo toko online">
+            <div class="b-bar"><div class="b-dots"><span></span><span></span><span></span></div><div class="b-url"><i class="fa-solid fa-lock" aria-hidden="true"></i> Demo toko online</div></div>
+            <img src="img/demo-toko.jpg" alt="Tampilan beranda demo toko online tanaman Rimbun" width="1200" height="750" loading="lazy">
+          </a>
+          <a class="shot sub" href="../demo/toko/pesanan.html?no=RMBDEMO" aria-label="Buka demo halaman lacak pesanan">
+            <img src="img/demo-toko-pesanan.jpg" alt="Tampilan halaman pesanan dengan kode pembayaran dan status" width="1200" height="750" loading="lazy">
+          </a>
+        </div>
+        <span class="demo-kind"><i class="fa-solid fa-store" aria-hidden="true"></i> UMKM &amp; toko online</span>
+        <h3>Toko online</h3>
+        <p class="d">Toko tanaman dengan alur belanja utuh, dari memilih produk sampai melacak pesanan.</p>
+        <div class="feat-chips"><span><i class="fa-solid fa-filter" aria-hidden="true"></i> Katalog &amp; filter</span><span><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i> Keranjang &amp; voucher</span><span><i class="fa-solid fa-truck-fast" aria-hidden="true"></i> Ongkir otomatis</span><span><i class="fa-solid fa-qrcode" aria-hidden="true"></i> Checkout &amp; lacak</span></div>
+        <div class="demo-actions">
+          <a class="btn btn-primary" href="../demo/toko/index.html"><i class="fa-solid fa-display" aria-hidden="true"></i> Buka demo toko</a>
+          <a class="btn btn-outline" href="../demo/toko/katalog.html">Coba belanja</a>
+        </div>
+      </article>
     </div>
   </div>
 </section>

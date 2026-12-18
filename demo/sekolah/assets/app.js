@@ -229,6 +229,9 @@
     else showToast("Di website asli, tombol ini membagikan berita ke "+b.getAttribute("aria-label").replace("Bagikan ke ","")+".");
   }); });
 
+  /* clear field errors as soon as the user fixes them */
+  ["input","change"].forEach(function(ev){ document.addEventListener(ev,function(e){ var f=e.target.closest&&e.target.closest(".field.invalid"); if(f&&e.target.value.trim()) f.classList.remove("invalid"); }); });
+
   onScroll();
 })();
 

@@ -553,3 +553,6 @@
   @media(max-width:900px){.portal-wrap{grid-template-columns:1fr}.side{position:static}.side nav{flex-direction:row;overflow-x:auto}.side nav button{white-space:nowrap}}
   .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
   .portal-wrap > *, .reg-in > *, .grid-2 > *, .contact-in > *{min-width:0}
+  .faq-2{display:grid;grid-template-columns:.8fr 1.4fr;gap:48px}
+  .promo-card{display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center;padding:30px;border:2px solid var(--tinta);box-shadow:8px 8px 0 var(--krayon)}
+  @media(max-width:900px){.faq-2{grid-template-columns:1fr;gap:24px}.promo-card{grid-template-columns:1fr;gap:16px;padding:24px}}
